@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/CPS-530-Lab-10/static/css/main.38f93f00.css",
+    "main.js": "/CPS-530-Lab-10/static/js/main.bba8fdbf.js",
+    "static/js/453.e3fb39ad.chunk.js": "/CPS-530-Lab-10/static/js/453.e3fb39ad.chunk.js",
+    "index.html": "/CPS-530-Lab-10/index.html",
+    "main.38f93f00.css.map": "/CPS-530-Lab-10/static/css/main.38f93f00.css.map",
+    "main.bba8fdbf.js.map": "/CPS-530-Lab-10/static/js/main.bba8fdbf.js.map",
+    "453.e3fb39ad.chunk.js.map": "/CPS-530-Lab-10/static/js/453.e3fb39ad.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.38f93f00.css",
+    "static/js/main.bba8fdbf.js"
+  ]
+}
